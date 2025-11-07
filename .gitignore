@@ -1,0 +1,4 @@
+venv/
+nonsense/
+__pycache__/
+.vscode/
